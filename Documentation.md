@@ -8,7 +8,7 @@ For the full list of available tokens, please refer to the [Bogus official docum
 
 ## Tokens
 
-### 🛠️ Custom Tokens
+### 🛠️ Custom
 
 | Token | Description | Example Output |
 |-------|-------------|----------------|
