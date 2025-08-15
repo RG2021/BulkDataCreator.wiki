@@ -75,7 +75,7 @@ For the full list of available tokens, please refer to the [Bogus official docum
 | `Internet.Mac()`      | MAC address          | `00:1A:2B:3C:4D:5E`    |
 
 
-### 📅 Date Tokens
+### 📅 Date
 | Token                    | Description                         | Example Output |
 | ------------------------ | ----------------------------------- | -------------- |
 | `Date.Past()`            | Generates a date in the past        | `2023-07-14`   |
