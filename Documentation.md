@@ -20,7 +20,7 @@ For the full list of available tokens, please refer to the [Bogus official docum
 
 
 
-### 🏠 Address Tokens
+### 🏠 Address
 | Token                     | Description                | Example Output                  |
 | ------------------------- | -------------------------- | ------------------------------- |
 | `Address.FullAddress()`   | Full street, city, country | `123 Main St, Springfield, USA` |
@@ -29,7 +29,7 @@ For the full list of available tokens, please refer to the [Bogus official docum
 | `Address.Country()`       | Country name               | `USA`                           |
 | `Address.ZipCode()`       | Postal/ZIP code            | `90210`                         |
 
-### 👤 Name Tokens
+### 👤 Name
 | Token              | Description       | Example Output      |
 | ------------------ | ----------------- | ------------------- |
 | `Name.FirstName()` | First name        | `John`              |
