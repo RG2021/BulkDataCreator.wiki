@@ -1,6 +1,6 @@
 ## Introduction
 
-This wiki provides a quick reference to some commonly used bogus faker and custom tokens that can be used within the Bulk Data Generator tool.
+This wiki provides a quick reference to some commonly used bogus faker and custom tokens that can be used within the Bulk Data Creator tool.
 These tokens can be used to quickly generate realistic mock data for testing, demos, or seeding sample records — without manually creating values.
 
 We’ve listed just a few example tokens from each category to help you get started.
